@@ -20,9 +20,8 @@ namespace Exercise_37
 
                 Console.Write($"Analizando Caballo en {row1}{h1[0]} => ");
 
-                bool conflict = false;
-
                 for (int j = 0; j < horses.Length; j++)
+
                 {
                     if (i == j) continue;
 
@@ -36,15 +35,10 @@ namespace Exercise_37
 
                     if ((dRow == 2 && dCol == 1) || (dRow == 1 && dCol == 2))
                     {
-                        if (conflict) Console.Write(", ");
-                        Console.Write(h2);
-                        conflict = true;
-                    }
-                }
 
-                if (!conflict)
-                {
-                    Console.Write("ninguno");
+                        Console.Write($"Conflicto con {row2}{h2[0]} ");
+
+                    }
                 }
 
                 Console.WriteLine();
