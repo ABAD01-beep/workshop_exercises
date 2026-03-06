@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/28/">
+    <Project Path="Exercises_28/Exercises_28.csproj" Id="aa84a4ec-b36b-40ec-af7a-90aff2b7fe60" />
+  </Folder>
+  <Folder Name="/37/">
+    <Project Path="Exercise_37/Exercise_37.csproj" Id="e704ac31-b675-40b3-a920-024523c8445a" />
+  </Folder>
+  <Folder Name="/Shared/" />
+</Solution>
