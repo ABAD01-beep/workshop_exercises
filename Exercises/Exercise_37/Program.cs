@@ -18,7 +18,7 @@ namespace Exercise_37
                 int col1 = h1[0] - 'A';
                 int row1 = int.Parse(h1[1].ToString());
 
-                Console.Write($"{h1} conflicto con: ");
+                Console.Write($"Analizando Caballo en {row1}{h1[0]} => ");
 
                 bool conflict = false;
 
